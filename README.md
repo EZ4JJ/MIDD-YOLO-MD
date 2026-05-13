@@ -54,21 +54,6 @@ YOLO-MD_SIDFA.pt
 
 These weights correspond to the YOLO26n baseline model, pruning model, knowledge distillation model, SIDFA-augmented model, and the final YOLO-MD model.
 
-## Usage
-
-After downloading the dataset and weights, unzip the files and run validation or prediction using Ultralytics YOLO.
-
-Validation example:
-
-```bash
-yolo detect val model=YOLO-MD_SIDFA.pt data=MIDD/data.yaml imgsz=640
-```
-
-Prediction example:
-
-```bash
-yolo detect predict model=YOLO-MD_SIDFA.pt source=your_image_path imgsz=640
-```
 
 ## Repository contents
 
@@ -81,6 +66,3 @@ MIDD-YOLO-MD
     └── Ablation_study_of_YOLO-MD_weights.zip
 ```
 
-## Note
-
-The released dataset and weights are provided for reproducibility of the experiments.
